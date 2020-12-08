@@ -1,1 +1,1 @@
-![Mockup](https://imgur.com/a/gyeE9Z7)
+![](https://imgur.com/a/gyeE9Z7)
