@@ -1,0 +1,1 @@
+![](https://github.com/BmErucar/SWE573/blob/master/Class%20diagram.png)
